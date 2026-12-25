@@ -1,0 +1,2 @@
+mkdir -p build
+cc -Iinclude -std=c11 -Wall -Wextra -Wpedantic -Werror -O2 src/rate_limiter.c src/demo.c -o build/demo

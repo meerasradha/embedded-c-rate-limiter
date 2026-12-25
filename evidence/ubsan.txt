@@ -1,0 +1,11 @@
+UBSan host run (no hardware); exit code 0.
+PASS TC-R01 | 3 grants, fourth blocked, 999 denied, 1000/1001 allowed
+PASS TC-R02 | sliding expiry is per accepted request
+PASS TC-R03 | 999 rejected retries do not extend window
+PASS TC-R04 | UINT32_MAX rollover; age 999/1000 boundary verified
+PASS TC-R05 | backward tick rejected; state unchanged
+PASS TC-R06 | ambiguous half-range rejected; largest valid forward gap allowed
+PASS TC-R07 | init resets state; null argument handled
+PASS TC-R08 | fixed-window burst loophole prevented
+PASS TC-R09 | 50,000 deterministic events matched 64-bit reference model
+9/9 rate-limiting test groups passed

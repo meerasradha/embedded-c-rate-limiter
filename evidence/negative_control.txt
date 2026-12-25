@@ -1,0 +1,5 @@
+Negative control: change strict retention to inclusive retention at 1000 ms.
+Mutant compiled successfully.
+Test executable exit: -6
+Actual diagnostic: mutant: /workspace/scratch/ab515f21b669/embedded_rate_limiter/tests/test_rate_limiter.c:10: check: Assertion `r.status == status' failed.
+Result: mutation detected by assertions. Original source unchanged.
